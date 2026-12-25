@@ -1,0 +1,9 @@
+/Binaries/
+/Builds/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/.vs/
+/TestArtifacts/
+/Scripts/__pycache__/
+*.sln

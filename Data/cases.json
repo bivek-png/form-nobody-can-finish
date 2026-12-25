@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "caseId": "plain",
+      "title": "What Does This Mean?",
+      "applicantAlias": "Mara",
+      "storyIntro": "The housing support portal opens tomorrow. Mara has a utility bill ready, but three lines on the upload page have stopped her.",
+      "success": "Mara found the accepted proof, understood the due date, and uploaded it.",
+      "lesson": "Put plain language, meaningful labels, and concrete expectations where people need them.",
+      "issues": [
+        {
+          "issueId": "jargon",
+          "category": "PlainLanguage",
+          "field": "Instructions",
+          "broken": "Provide substantiating documentation of domiciliary circumstances pursuant to the relevant subsection.",
+          "evidence": "Applicant note: Is this asking where I live now or where I was born?",
+          "correctOptionId": "2",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Provide further evidence per agency protocol.",
+              "explanation": "The jargon leaves the requested fact unclear."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Upload a document showing your current address, such as a recent utility bill.",
+              "explanation": "Current address and the example answer the question directly."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Continue without showing any instructions.",
+              "explanation": "The missing instructions leave the applicant guessing."
+            }
+          ]
+        },
+        {
+          "issueId": "upload",
+          "category": "PlainLanguage",
+          "field": "Upload button",
+          "broken": "The upload control says only \"Attach.\"",
+          "evidence": "Sample letter: the portal takes proof of current address here, and other documents go on later pages.",
+          "correctOptionId": "3",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "More",
+              "explanation": "The label does not identify the action."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Attach now",
+              "explanation": "The label says how to act but omits what to attach."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Upload proof of current address",
+              "explanation": "The action and the purpose are clear out of context."
+            }
+          ]
+        },
+        {
+          "issueId": "deadline",
+          "category": "PlainLanguage",
+          "field": "Accepted documents and deadline",
+          "broken": "Submit promptly. Acceptable evidence is described elsewhere.",
+          "evidence": "Policy handbook: bill or signed lease. This fictional submission closes on December 15 at 5 p.m. local office time.",
+          "correctOptionId": "1",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Upload a recent utility bill or signed lease by December 15 at 5 p.m. local office time.",
+              "explanation": "The accepted examples and cutoff are available at the field."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Do not delay. Incorrect submissions may be rejected.",
+              "explanation": "The warning provides no usable deadline."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Read the handbook before continuing.",
+              "explanation": "The detour keeps basic expectations away from the field."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "duplicate",
+      "title": "The Same Question Again",
+      "applicantAlias": "Jordan",
+      "storyIntro": "Jordan has ten minutes left on a shared computer. The portal asks the same household questions across several pages.",
+      "success": "Jordan reviewed the reused information and submitted without typing it again.",
+      "lesson": "Reuse answers when the meaning is the same. Explain why needed fields matter and avoid collecting unused data.",
+      "issues": [
+        {
+          "issueId": "address",
+          "category": "DuplicateInformation",
+          "field": "Address repeated three times",
+          "broken": "Each page requires retyping the same home address.",
+          "evidence": "Comparison printout: all three sections use the same current home address. A mailing address is different and may be needed.",
+          "correctOptionId": "3",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Delete all address fields.",
+              "explanation": "The current address is required by the fictional process."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Keep three required entries to catch typos.",
+              "explanation": "Repeated typing adds effort and introduces inconsistency."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Ask for home address once. Keep mailing address only when different.",
+              "explanation": "Reuse the home address while supporting a distinct mailing address."
+            }
+          ]
+        },
+        {
+          "issueId": "name",
+          "category": "DuplicateInformation",
+          "field": "Review name",
+          "broken": "At review, applicants must retype the exact name they already entered.",
+          "evidence": "Review printout: reviewers only need the name confirmed, and applicants can correct a typo.",
+          "correctOptionId": "1",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Show the entered name with an Edit link.",
+              "explanation": "Reuse existing input and keep a path to correction."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Hide the original name and ask for it again.",
+              "explanation": "Required re-entry adds work without improving review."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Display the name and prohibit changes.",
+              "explanation": "An editable review helps catch ordinary mistakes."
+            }
+          ]
+        },
+        {
+          "issueId": "job",
+          "category": "DuplicateInformation",
+          "field": "Job title",
+          "broken": "The job title is required. The alternate contact is marked with an unexplained star.",
+          "evidence": "Rules chart: job title is unused. Alternate contact is used only if the applicant asks staff to call someone else.",
+          "correctOptionId": "2",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Make both fields required.",
+              "explanation": "The agency would collect unnecessary information."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Remove job title and label alternate contact optional, with its purpose.",
+              "explanation": "Collect only useful information and explain why optional data is requested."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Remove alternate contact and keep job title.",
+              "explanation": "This leaves the unnecessary field and removes a useful choice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "validation",
+      "title": "Invalid. Try Again.",
+      "applicantAlias": "Sam",
+      "storyIntro": "Sam typed a fictional intake code and attached a file. A generic error sent the application back to an empty page.",
+      "success": "Sam corrected the intake code and attachment, with the rest of the form intact.",
+      "lesson": "Show actionable errors next to the affected controls, preserve valid entries, and give format examples.",
+      "issues": [
+        {
+          "issueId": "error",
+          "category": "ValidationFeedback",
+          "field": "Error banner",
+          "broken": "The page says \"Error!\" in red at the top.",
+          "evidence": "Error printout: the fictional intake code was entered as 1234. The field expects three letters and three digits.",
+          "correctOptionId": "3",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Replace the red banner with a red icon.",
+              "explanation": "A color or icon cannot explain the correction."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Show \"Invalid\" on every page.",
+              "explanation": "The applicant still does not know which field, why, or how to fix it."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "At Intake code, say \"Enter three letters and three digits, such as ABC123.\"",
+              "explanation": "A location, expected format, and example support recovery."
+            }
+          ]
+        },
+        {
+          "issueId": "retain",
+          "category": "ValidationFeedback",
+          "field": "Cleared answers",
+          "broken": "All ordinary typed responses disappear after a failed test.",
+          "evidence": "Monitor snapshot: four unrelated fields were accepted before the upload was rejected.",
+          "correctOptionId": "2",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Clear the page and tell Sam to start again.",
+              "explanation": "Re-entry adds effort unrelated to the upload error."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Keep all entered answers available for review and correction.",
+              "explanation": "Preserving answers lets the applicant focus on the problem."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Keep only the intake code and clear the other fields.",
+              "explanation": "Clearing unrelated fields creates needless work."
+            }
+          ]
+        },
+        {
+          "issueId": "format",
+          "category": "ValidationFeedback",
+          "field": "File type",
+          "broken": "The attachment box rejects files without naming supported formats.",
+          "evidence": "File guide: the fictional portal accepts PDF or PNG only.",
+          "correctOptionId": "1",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Show \"PDF or PNG\" by the upload field and repeat it if a file is rejected.",
+              "explanation": "Early guidance prevents the error, and the retry message explains it."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Display \"File invalid\" only after a failure.",
+              "explanation": "People still have to guess which format works."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Say \"Use a supported file.\"",
+              "explanation": "A supported-format list is the missing information."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "keyboard",
+      "title": "No Mouse, No Access",
+      "applicantAlias": "Lee",
+      "storyIntro": "Lee has an application ready to send using a keyboard and assistive technology. The focus path breaks at the document control.",
+      "success": "Lee reached and operated each test control in reading order using the keyboard.",
+      "lesson": "Make controls keyboard operable and give them clear labels, a logical sequence, and a visible focus indicator.",
+      "issues": [
+        {
+          "issueId": "labels",
+          "category": "KeyboardAccess",
+          "field": "Unlabeled icon",
+          "broken": "A paperclip icon has no visible name and no spoken name.",
+          "evidence": "Audit printout: the control opens a file picker for proof of address.",
+          "correctOptionId": "2",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Make the paperclip larger.",
+              "explanation": "A larger icon still lacks a clear action and name."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Give the control a visible and accessible name, Upload proof of address.",
+              "explanation": "The named action identifies the document and works across modalities."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Describe the icon aloud as Paperclip.",
+              "explanation": "A shape description does not explain what the control does."
+            }
+          ]
+        },
+        {
+          "issueId": "order",
+          "category": "KeyboardAccess",
+          "field": "Focus order",
+          "broken": "Tab jumps from the first field straight to Submit.",
+          "evidence": "Tab trace: reading order is Read instructions, Upload proof, then Submit.",
+          "correctOptionId": "3",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Send focus straight to Submit.",
+              "explanation": "Skipping required controls makes completing the form difficult."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Randomize the first focused control.",
+              "explanation": "Unpredictable order sends people searching."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Make focus follow Read instructions, Upload proof, then Submit.",
+              "explanation": "Reading order preserves context and exposes required controls."
+            }
+          ]
+        },
+        {
+          "issueId": "operate",
+          "category": "KeyboardAccess",
+          "field": "Mouse-only upload",
+          "broken": "The file picker opens on click only.",
+          "evidence": "Audit keyboard: focusing the upload control does nothing when Enter or Space is pressed.",
+          "correctOptionId": "1",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Use a real button activated by Enter or Space.",
+              "explanation": "Keyboard activation works with standard button behavior."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Add a pointer graphic to the mouse-only control.",
+              "explanation": "Pointer cues do not add keyboard operation."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Let Tab reach the icon but keep activation mouse-only.",
+              "explanation": "Focus without an activation path still blocks completion."
+            }
+          ]
+        },
+        {
+          "issueId": "focus",
+          "category": "KeyboardAccess",
+          "field": "Invisible keyboard focus",
+          "broken": "Focused controls look just like unfocused controls.",
+          "evidence": "Audit snapshot: the user cannot identify their location after pressing Tab.",
+          "correctOptionId": "2",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Hide rings on buttons to reduce clutter.",
+              "explanation": "Hiding focus removes the position cue."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Give focused controls a distinct, high-contrast outline.",
+              "explanation": "A distinct outline locates the current control."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Change the page background whenever focus moves.",
+              "explanation": "A page-wide change does not identify the focused control."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "final",
+      "title": "Last Applicant, Last Chance",
+      "applicantAlias": "Riley",
+      "storyIntro": "Riley is applying for emergency heating assistance tonight. Inspect this new form and decide what to change before running the test.",
+      "success": "Riley corrected an account-code typo, kept the contact details, and submitted a clear utility statement.",
+      "lesson": "Clarity, reduced re-entry, and actionable feedback work together in a single application.",
+      "issues": [
+        {
+          "issueId": "statement",
+          "category": "PlainLanguage",
+          "field": "Document request",
+          "broken": "Supply corroboration of thermal service liability.",
+          "evidence": "Specimen: Riley has the most recent heating bill for the address listed in the application.",
+          "correctOptionId": "3",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Submit the required document.",
+              "explanation": "This leaves the accepted document unspecified."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Supply documentation of thermal service liability as soon as practicable.",
+              "explanation": "The rewrite keeps the original jargon."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Upload your most recent heating bill for the address on this form.",
+              "explanation": "The repair tells Riley exactly what to upload."
+            }
+          ]
+        },
+        {
+          "issueId": "contact",
+          "category": "DuplicateInformation",
+          "field": "Contact confirmation",
+          "broken": "The review page requires retyping the phone number entered two pages earlier.",
+          "evidence": "Review step: staff use the same callback number already provided.",
+          "correctOptionId": "2",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Remove the phone number from review and prevent changes.",
+              "explanation": "People need a chance to check the callback number."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Show the callback number already entered with an Edit link.",
+              "explanation": "Reuse saves effort and the Edit action preserves control."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Require the same phone number in both fields for confirmation.",
+              "explanation": "Required re-entry adds burden."
+            }
+          ]
+        },
+        {
+          "issueId": "code",
+          "category": "ValidationFeedback",
+          "field": "Account code feedback",
+          "broken": "A banner says \"Submission failed\" and clears all fields.",
+          "evidence": "Test observation: the fictional provider code A123 was entered with four characters. The expected pattern is two letters and four digits.",
+          "correctOptionId": "1",
+          "options": [
+            {
+              "optionId": "1",
+              "displayLabel": "Keep entries and say \"Provider code: Enter two letters and four digits, such as AB1234.\"",
+              "explanation": "Retained entries and a concrete correction support recovery."
+            },
+            {
+              "optionId": "2",
+              "displayLabel": "Clear the form and tell the applicant to contact support.",
+              "explanation": "Restarting adds work without describing the problem."
+            },
+            {
+              "optionId": "3",
+              "displayLabel": "Show a red dot beside the code field.",
+              "explanation": "A dot identifies a location but gives no remedy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

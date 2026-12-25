@@ -1,0 +1,48 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "A Night at the Access Office",
+  "Plugins": [
+    {
+      "Name": "ModelContextProtocol",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "AllToolsets",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Enabled": false,
+      "Name": "AndroidFileServer"
+    },
+    {
+      "Enabled": false,
+      "Name": "UdpMessaging"
+    },
+    {
+      "Enabled": false,
+      "Name": "TcpMessaging"
+    }
+  ],
+  "Modules": [
+    {
+      "Name": "FormNobodyCanFinish",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
